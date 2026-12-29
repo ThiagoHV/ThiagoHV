@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="./assets/diorama.png" width="100%" alt="Thiago Vieira — 3D Studio Diorama: Web apps, browser tools and indie games" />
+﻿<p align="center">
+  <img src="./assets/rpg-sheet.png" width="100%" alt="Thiago Vieira — Clean RPG Character Sheet & 3D ActionRPG Knight" />
 </p>
 
 <p align="center">
