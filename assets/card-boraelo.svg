@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="198" viewBox="0 0 580 198" role="img" aria-label="BoraElo — Real-time video, voice, screen share, file transfer">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b111c"/>
+      <stop offset="100%" stop-color="#0e1624"/>
+    </linearGradient>
+    <radialGradient id="cardGlow" cx="10%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0b111c" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="578" height="196" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="580" height="198" fill="url(#cardBg)"/>
+    <rect width="580" height="198" fill="url(#cardGlow)"/>
+    <rect x="0" y="0" width="580" height="2.5" fill="#34d399" fill-opacity="0.85"/>
+
+    <g transform="translate(24, 22)">
+      <rect x="0" y="0" width="42" height="42" rx="10" fill="#0a221c" stroke="#34d399" stroke-opacity="0.45" stroke-width="1"/>
+      
+      <rect x="10" y="15" width="4" height="14" rx="2" fill="#34d399"/>
+      <rect x="19" y="8" width="4" height="28" rx="2" fill="#6ee7b7"/>
+      <rect x="28" y="13" width="4" height="18" rx="2" fill="#22d3ee"/>
+    
+    </g>
+
+    <text x="80" y="42" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc" letter-spacing="-0.3">BoraElo</text>
+    <text x="80" y="60" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748b">boraelo.vercel.app</text>
+
+    <g transform="translate(416, 26)">
+      <rect x="0" y="0" width="140" height="24" rx="12" fill="#0a221c" stroke="#34d399" stroke-opacity="0.48" stroke-width="1"/>
+      <circle cx="14" cy="12" r="3.5" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="25" y="15.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34d399" letter-spacing="0.4">LIVE · SFU 20P</text>
+    </g>
+
+    <text x="24" y="99" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">Real-time video, voice, screen share, file transfer</text>
+    <text x="24" y="120" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#94a3b8">&amp; synced YouTube music rooms for up to 20 users.</text>
+
+    <g transform="translate(24, 148)">
+        <rect x="0" y="0" width="60" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <text x="30" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">React</text>
+      </g>
+      <g transform="translate(92, 148)">
+        <rect x="0" y="0" width="105.6" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <text x="52.8" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">LiveKit SFU</text>
+      </g>
+      <g transform="translate(205.6, 148)">
+        <rect x="0" y="0" width="67.6" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <text x="33.8" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">WebRTC</text>
+      </g>
+      <g transform="translate(281.2, 148)">
+        <rect x="0" y="0" width="82.8" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <text x="41.4" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">Supabase</text>
+      </g>
+
+    <g transform="translate(532, 148)">
+      <rect x="0" y="0" width="24" height="24" rx="6" fill="#131d2e" stroke="#243247"/>
+      <path d="M8.5 15.5 L15.5 8.5 M10 8.5 H15.5 V14" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="578" height="196" rx="14" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+</svg>

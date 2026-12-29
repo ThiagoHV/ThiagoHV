@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="266" height="38" viewBox="0 0 266 38" role="img" aria-label="EMAIL: thiagoh.vieira02@gmail.com">
+  <rect x="1" y="1" width="264" height="36" rx="9" fill="#0b111c" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="7" y="7" width="24" height="24" rx="6" fill="#0a221c" stroke="#34d399" stroke-opacity="0.45" stroke-width="1"/>
+  <g transform="translate(7, 7)"><rect x="5" y="7" width="14" height="10" rx="2" fill="none" stroke="#34d399" stroke-width="1.5"/>
+           <path d="M5.5 8 L12 13 L18.5 8" fill="none" stroke="#34d399" stroke-width="1.5" stroke-linejoin="round"/></g>
+  <text x="40" y="23" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#34d399" letter-spacing="0.6">EMAIL</text>
+  <text x="89" y="23" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#e2e8f0">thiagoh.vieira02@gmail.com</text>
+</svg>
