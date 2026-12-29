@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-label="FFmpeg">
+  <defs>
+    <radialGradient id="tg-ffmpeg" cx="65%" cy="18%" r="75%">
+      <stop offset="0%" stop-color="#171e2a"/>
+      <stop offset="58%" stop-color="#0b0f16"/>
+      <stop offset="100%" stop-color="#080b10"/>
+    </radialGradient>
+    <linearGradient id="tr-ffmpeg" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="38%" stop-color="#cbd5e1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1b212a" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.85" y="0.85" width="58.3" height="58.3" rx="16" fill="url(#tg-ffmpeg)" stroke="url(#tr-ffmpeg)" stroke-width="1.35"/>
+  <svg x="14" y="14" width="32" height="32" viewBox="0 0 24 24" fill="#22c55e"><path d="M21.72 17.91V6.5l-.53-.49L9.05 18.52l-1.29-.06L24 1.53l-.33-.95-11.93 1-5.75 6.6v-.23l4.7-5.39-1.38-.77-9.11.77v2.85l1.91.46v.01l.19-.01-.56.66v10.6c.609-.126 1.22-.241 1.83-.36L14.12 5.22l.83-.04L0 21.44l9.67.82 1.35-.77 6.82-6.74v2.15l-5.72 5.57 11.26.95.35-.94v-3.16l-3.29-.18c.434-.403.858-.816 1.28-1.23z"/></svg>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-label="Vercel">
+  <defs>
+    <radialGradient id="tg-vercel" cx="65%" cy="18%" r="75%">
+      <stop offset="0%" stop-color="#171e2a"/>
+      <stop offset="58%" stop-color="#0b0f16"/>
+      <stop offset="100%" stop-color="#080b10"/>
+    </radialGradient>
+    <linearGradient id="tr-vercel" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="38%" stop-color="#cbd5e1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1b212a" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.85" y="0.85" width="58.3" height="58.3" rx="16" fill="url(#tg-vercel)" stroke="url(#tr-vercel)" stroke-width="1.35"/>
+  <svg x="14" y="14" width="32" height="32" viewBox="0 0 24 24" fill="#f4f6f9"><path d="m12 1.608 12 20.784H0Z"/></svg>
+</svg>
