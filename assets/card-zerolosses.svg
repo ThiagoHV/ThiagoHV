@@ -1,67 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="198" viewBox="0 0 580 198" role="img" aria-label="ZeroLosses — Unlimited browser video compressor &amp; 800+ pair">
-  <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b111c"/>
-      <stop offset="100%" stop-color="#0e1624"/>
-    </linearGradient>
-    <radialGradient id="cardGlow" cx="10%" cy="0%" r="75%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#0b111c" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="clip">
-      <rect x="1" y="1" width="578" height="196" rx="14"/>
-    </clipPath>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="156" viewBox="0 0 580 156" role="img" aria-label="ZeroLosses — Unlimited 100% local video compressor &amp; universal">
+  <rect x="1" y="1" width="578" height="154" rx="12" fill="#10151e" stroke="#222b3a" stroke-width="1.2"/>
 
-  <g clip-path="url(#clip)">
-    <rect width="580" height="198" fill="url(#cardBg)"/>
-    <rect width="580" height="198" fill="url(#cardGlow)"/>
-    <rect x="0" y="0" width="580" height="2.5" fill="#22d3ee" fill-opacity="0.85"/>
-
-    <g transform="translate(24, 22)">
-      <rect x="0" y="0" width="42" height="42" rx="10" fill="#091f2a" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1"/>
-      
-      <polygon points="21,8 34,21 21,34 8,21" fill="none" stroke="#22d3ee" stroke-width="2.2"/>
-      <polygon points="21,14 28,21 21,28 14,21" fill="#22d3ee" fill-opacity="0.35" stroke="#67e8f9" stroke-width="1.4"/>
+  <!-- Subtle icon badge -->
+  <g transform="translate(22, 20)">
+    <rect x="0" y="0" width="28" height="28" rx="7" fill="#161e2b" stroke="#263244" stroke-width="1"/>
     
-    </g>
-
-    <text x="80" y="42" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc" letter-spacing="-0.3">ZeroLosses</text>
-    <text x="80" y="60" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748b">zerolosses.vercel.app</text>
-
-    <g transform="translate(394, 26)">
-      <rect x="0" y="0" width="162" height="24" rx="12" fill="#091f2a" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1"/>
-      <circle cx="14" cy="12" r="3.5" fill="#22d3ee">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
-      </circle>
-      <text x="25" y="15.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#22d3ee" letter-spacing="0.4">LIVE · 100% LOCAL</text>
-    </g>
-
-    <text x="24" y="99" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">Unlimited browser video compressor &amp; 800+ pair</text>
-    <text x="24" y="120" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#94a3b8">universal file converter with GPU WebCodecs &amp; WASM.</text>
-
-    <g transform="translate(24, 148)">
-        <rect x="0" y="0" width="98" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
-        <text x="49" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">TypeScript</text>
-      </g>
-      <g transform="translate(130, 148)">
-        <rect x="0" y="0" width="90.39999999999999" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
-        <text x="45.199999999999996" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">WebCodecs</text>
-      </g>
-      <g transform="translate(228.39999999999998, 148)">
-        <rect x="0" y="0" width="105.6" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
-        <text x="52.8" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">FFmpeg.wasm</text>
-      </g>
-      <g transform="translate(342, 148)">
-        <rect x="0" y="0" width="60" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
-        <text x="30" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">Vite</text>
-      </g>
-
-    <g transform="translate(532, 148)">
-      <rect x="0" y="0" width="24" height="24" rx="6" fill="#131d2e" stroke="#243247"/>
-      <path d="M8.5 15.5 L15.5 8.5 M10 8.5 H15.5 V14" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
+      <polygon points="14,5 23,14 14,23 5,14" fill="none" stroke="#60a5fa" stroke-width="1.7" stroke-linejoin="round"/>
+      <circle cx="14" cy="14" r="2.5" fill="#94a3b8"/>
+    
   </g>
 
-  <rect x="1" y="1" width="578" height="196" rx="14" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Title -->
+  <text x="62" y="40" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#f8fafc" letter-spacing="-0.25">ZeroLosses</text>
+
+  <!-- Quiet category pill -->
+  <g transform="translate(434, 22)">
+    <rect x="0" y="0" width="122" height="24" rx="12" fill="#161e2b" stroke="#263244" stroke-width="1"/>
+    <circle cx="12" cy="12" r="2.8" fill="#34d399"/>
+    <text x="21" y="16" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#cbd5e1">Browser Tool</text>
+  </g>
+
+  <!-- Airy description -->
+  <text x="22" y="76" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#cbd5e1">Unlimited 100% local video compressor &amp; universal</text>
+  <text x="22" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#94a3b8">file converter powered by GPU WebCodecs &amp; FFmpeg.</text>
+
+  <!-- Quiet bottom divider + stack + arrow -->
+  <line x1="22" y1="116" x2="558" y2="116" stroke="#1b2330" stroke-width="1"/>
+  <text x="22" y="138" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#64748b">TypeScript · WebCodecs · FFmpeg.wasm · Vite</text>
+  <path d="M546 138 L554 130 M548 130 H554 V136" fill="none" stroke="#60a5fa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
