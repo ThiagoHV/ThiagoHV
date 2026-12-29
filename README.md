@@ -63,6 +63,11 @@ const thiago = {
       <img src="./assets/proj-actionrpg.svg" width="100%" alt="ActionRPG" />
       <br />
       &nbsp;<a href="https://godotengine.org" title="Godot Engine"><img src="./assets/tech-godot.svg" width="34" height="34" alt="Godot Engine" /></a>&nbsp;&nbsp;<a href="https://www.blender.org" title="Blender"><img src="./assets/tech-blender.svg" width="34" height="34" alt="Blender" /></a>&nbsp;&nbsp;<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" title="C#"><img src="./assets/tech-csharp.svg" width="34" height="34" alt="C#" /></a>
+      <details>
+        <summary><sub><code>preview · Cinzas do Colosso</code></sub></summary>
+        <br />
+        <img src="./assets/preview-actionrpg.gif" width="100%" alt="ActionRPG — Cinzas do Colosso gameplay preview" />
+      </details>
     </td>
   </tr>
 </table>
