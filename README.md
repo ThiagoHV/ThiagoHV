@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Thiago Vieira — Web apps, browser tools and indie games" />
+  <img src="./assets/header.svg" width="100%" alt="Thiago Vieira — Web apps, browser tools and indie games" />
 </p>
 
 <p align="center">
