@@ -1,5 +1,5 @@
 ﻿<p align="center">
-  <img src="./assets/rpg-sheet.png" width="100%" alt="Thiago Vieira — Clean RPG Character Sheet & 3D ActionRPG Knight" />
+  <img src="./assets/rpg-crystal.png" width="100%" alt="Thiago Vieira — Clean RPG Character Sheet & 3D Crystal D20" />
 </p>
 
 <p align="center">
