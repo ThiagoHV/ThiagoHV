@@ -1,5 +1,5 @@
 ﻿<p align="center">
-  <img src="./assets/singularity.gif" width="100%" alt="Thiago Vieira — Developing web apps, browser tools and indie games" />
+  <img src="./assets/horizon.gif" width="100%" alt="Thiago Vieira — Developing web apps, browser tools and indie games" />
 </p>
 
 <p align="center">
