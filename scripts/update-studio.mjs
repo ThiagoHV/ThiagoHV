@@ -55,8 +55,8 @@ const results = await Promise.all(apps.map(async (app) => ({ ...app, check: awai
 
 const rows = results.map((r) => {
   const badge = r.check.ok
-    ? `\`live · ${r.check.ms}ms\``
-    : `\`down · ${r.check.status || 'err'}\``;
+    ? `\`live·${r.check.ms}ms\``
+    : `\`down·${r.check.status || 'err'}\``;
   return `| [**${r.name}**](${r.url}) | ${badge} | ${r.about} | ${r.stack} |`;
 });
 
