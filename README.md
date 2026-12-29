@@ -11,14 +11,14 @@
 <!-- STUDIO:START -->
 | Project | Status | About | Stack |
 | :--- | :--- | :--- | :--- |
-| [**BoraElo**](https://boraelo.vercel.app) | `live·128ms` | Video, voice, screen share, files & synced music rooms for up to 20 users | `React` `LiveKit` `Supabase` |
-| [**ZeroLosses**](https://zerolosses.vercel.app) | `live·80ms` | Unlimited local browser video compressor & universal file converter | `TypeScript` `WebCodecs` `FFmpeg` |
-| [**ZeroDistance**](https://zero-distance-git.vercel.app) | `live·248ms` | Browser-based 3D tactical sniper FPS with classic maps & custom operators | `JavaScript` `WebGL` `3D` |
-| [**ProjectChaos**](https://project-chaos-thiagohv.vercel.app) | `live·114ms` | Godot action game exported to WebAssembly with cloud saves | `Godot` `GDScript` `WASM` |
-| [**Street2Suit**](https://street2suit.vercel.app) | `live·113ms` | Dual-world English learning app with spaced repetition & speech drills | `React` `TypeScript` `Supabase` |
+| [**BoraElo**](https://boraelo.vercel.app) | `live·415ms` | Video, voice, screen share, files & synced music rooms for up to 20 users | `React` `LiveKit` `Supabase` |
+| [**ZeroLosses**](https://zerolosses.vercel.app) | `live·315ms` | Unlimited local browser video compressor & universal file converter | `TypeScript` `WebCodecs` `FFmpeg` |
+| [**ZeroDistance**](https://zero-distance-git.vercel.app) | `live·425ms` | Browser-based 3D tactical sniper FPS with classic maps & custom operators | `JavaScript` `WebGL` `3D` |
+| [**ProjectChaos**](https://project-chaos-thiagohv.vercel.app) | `live·469ms` | Godot action game exported to WebAssembly with cloud saves | `Godot` `GDScript` `WASM` |
+| [**Street2Suit**](https://street2suit.vercel.app) | `live·350ms` | Dual-world English learning app with spaced repetition & speech drills | `React` `TypeScript` `Supabase` |
 | **ActionRPG** | `wip` | 3D dark-fantasy action RPG with melee combat, parry & bosses | `Godot 4` `GDScript` `3D` |
 
-<sub>5/5 live · checked daily via GitHub Actions · 2026-12-29 18:53 UTC</sub>
+<sub>5/5 live · checked daily via GitHub Actions · 2026-12-29 19:48 UTC</sub>
 <!-- STUDIO:END -->
 
 ### Stack
