@@ -20,15 +20,15 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Probe live Vercel deployments and update README
+      - name: Probe live Vercel deployments and refresh cards
         run: node scripts/update-studio.mjs
 
       - name: Commit updated status
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet README.md; then
-            git add README.md
+          if ! git diff --quiet README.md assets/; then
+            git add README.md assets/card-*.svg
             git commit -m "chore: refresh live studio status"
             git push
           fi
