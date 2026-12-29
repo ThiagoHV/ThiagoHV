@@ -1,92 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" role="img" aria-label="Thiago Vieira (thv) — Web apps, browser tools and indie games">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="210" viewBox="0 0 840 210" role="img" aria-label="Thiago Vieira — Web apps, browser tools and indie games">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0f141c"/>
-      <stop offset="100%" stop-color="#121822"/>
+      <stop offset="100%" stop-color="#131a24"/>
     </linearGradient>
-    <radialGradient id="softLight" cx="85%" cy="30%" r="48%">
-      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.11"/>
+    <radialGradient id="softLight" cx="84%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.12"/>
       <stop offset="65%" stop-color="#818cf8" stop-opacity="0.03"/>
       <stop offset="100%" stop-color="#0f141c" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#94a3b8" fill-opacity="0.11"/>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94a3b8" fill-opacity="0.1"/>
     </pattern>
     <clipPath id="bclip">
-      <rect x="1" y="1" width="1198" height="230" rx="16"/>
+      <rect x="1" y="1" width="838" height="208" rx="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#bclip)">
-    <rect width="1200" height="232" fill="url(#bg)"/>
-    <rect width="1200" height="232" fill="url(#dots)"/>
-    <rect width="1200" height="232" fill="url(#softLight)"/>
+    <rect width="840" height="210" fill="url(#bg)"/>
+    <rect width="840" height="210" fill="url(#dots)"/>
+    <rect width="840" height="210" fill="url(#softLight)"/>
 
-    <!-- Left: clean editorial typography -->
-    <text x="56" y="72" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#60a5fa">@ThiagoHV</text>
+    <!-- Left: large, effortless 1:1 typography -->
+    <text x="44" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#60a5fa">@ThiagoHV</text>
 
-    <text x="56" y="124" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#f8fafc" letter-spacing="-1.2">Thiago Vieira</text>
+    <text x="44" y="110" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#f8fafc" letter-spacing="-0.8">Thiago Vieira</text>
 
-    <text x="56" y="158" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#94a3b8">
-      Building web apps, browser tools &amp; indie games.
+    <text x="44" y="144" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1">
+      Web apps, browser tools &amp; indie games.
     </text>
 
-    <!-- Quiet focus line -->
-    <g transform="translate(56, 186)" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#64748b">
-      <circle cx="4" cy="-4" r="3" fill="#34d399"/>
-      <text x="16" y="0" fill="#94a3b8">TypeScript · React · Godot 4 · WebGL · Realtime Web</text>
+    <g transform="translate(44, 174)">
+      <circle cx="4" cy="-4.5" r="3.5" fill="#34d399"/>
+      <text x="16" y="0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8">TypeScript · React · Godot 4 · WebGL</text>
     </g>
 
-    <!-- Right: clean minimal Web + Game Dev illustration (browser window + floating isometric cube + subtle gamepad) -->
-    <g transform="translate(888, 34)">
-      <!-- Minimal browser window card -->
-      <rect x="0" y="12" width="246" height="148" rx="12" fill="#0b1017" stroke="#253041" stroke-width="1.2"/>
-      <!-- Window top bar -->
-      <line x1="0" y1="38" x2="246" y2="38" stroke="#1e2736" stroke-width="1"/>
-      <circle cx="16" cy="25" r="3" fill="#334155"/>
-      <circle cx="28" cy="25" r="3" fill="#334155"/>
-      <circle cx="40" cy="25" r="3" fill="#334155"/>
-      <rect x="64" y="20" width="112" height="10" rx="5" fill="#161f2c"/>
+    <!-- Right: clean minimal Web + Game Dev visual (zero tiny text!) -->
+    <g transform="translate(572, 28)">
+      <!-- Browser frame -->
+      <rect x="0" y="6" width="224" height="142" rx="12" fill="#0b1017" stroke="#263143" stroke-width="1.2"/>
+      <line x1="0" y1="32" x2="224" y2="32" stroke="#1e2736" stroke-width="1"/>
+      <circle cx="15" cy="19" r="3" fill="#334155"/>
+      <circle cx="27" cy="19" r="3" fill="#334155"/>
+      <circle cx="39" cy="19" r="3" fill="#334155"/>
+      <rect x="60" y="14.5" width="102" height="9" rx="4.5" fill="#161f2c"/>
 
-      <!-- Left side inside window: minimal code lines -->
-      <g transform="translate(18, 56)">
-        <rect x="0" y="0" width="52" height="5" rx="2.5" fill="#60a5fa" fill-opacity="0.7"/>
-        <rect x="58" y="0" width="32" height="5" rx="2.5" fill="#334155"/>
-        <rect x="10" y="14" width="68" height="5" rx="2.5" fill="#475569"/>
-        <rect x="10" y="28" width="44" height="5" rx="2.5" fill="#34d399" fill-opacity="0.65"/>
-        <rect x="60" y="28" width="36" height="5" rx="2.5" fill="#334155"/>
-        <rect x="10" y="42" width="76" height="5" rx="2.5" fill="#475569"/>
-        <rect x="0" y="56" width="38" height="5" rx="2.5" fill="#334155"/>
+      <!-- Left pane: minimal code bars -->
+      <g transform="translate(18, 50)">
+        <rect x="0" y="0" width="46" height="5.5" rx="2.75" fill="#60a5fa" fill-opacity="0.78"/>
+        <rect x="52" y="0" width="28" height="5.5" rx="2.75" fill="#334155"/>
+        <rect x="10" y="15" width="60" height="5.5" rx="2.75" fill="#475569"/>
+        <rect x="10" y="30" width="38" height="5.5" rx="2.75" fill="#34d399" fill-opacity="0.72"/>
+        <rect x="54" y="30" width="30" height="5.5" rx="2.75" fill="#334155"/>
+        <rect x="10" y="45" width="68" height="5.5" rx="2.75" fill="#475569"/>
+        <rect x="0" y="60" width="36" height="5.5" rx="2.75" fill="#334155"/>
       </g>
 
-      <!-- Divider inside window -->
-      <line x1="126" y1="48" x2="126" y2="148" stroke="#1e2736" stroke-width="1"/>
+      <line x1="116" y1="42" x2="116" y2="138" stroke="#1e2736" stroke-width="1"/>
 
-      <!-- Right side inside window: clean gently floating isometric 3D game cube -->
-      <g transform="translate(186, 98)">
+      <!-- Right pane: clean floating 3D isometric game cube -->
+      <g transform="translate(170, 90)">
         <g>
           <animateTransform attributeName="transform" type="translate" values="0,-3; 0,3; 0,-3" dur="5s" repeatCount="indefinite"/>
-          <!-- Cube top -->
-          <polygon points="0,-30 26,-15 0,0 -26,-15" fill="#60a5fa" fill-opacity="0.22" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="1.4" stroke-linejoin="round"/>
-          <!-- Cube left -->
-          <polygon points="-26,-15 0,0 0,30 -26,15" fill="#1e293b" fill-opacity="0.75" stroke="#60a5fa" stroke-opacity="0.55" stroke-width="1.4" stroke-linejoin="round"/>
-          <!-- Cube right -->
-          <polygon points="26,-15 0,0 0,30 26,15" fill="#0f172a" fill-opacity="0.85" stroke="#60a5fa" stroke-opacity="0.4" stroke-width="1.4" stroke-linejoin="round"/>
+          <polygon points="0,-28 24,-14 0,0 -24,-14" fill="#60a5fa" fill-opacity="0.24" stroke="#60a5fa" stroke-opacity="0.9" stroke-width="1.5" stroke-linejoin="round"/>
+          <polygon points="-24,-14 0,0 0,28 -24,14" fill="#1e293b" fill-opacity="0.8" stroke="#60a5fa" stroke-opacity="0.55" stroke-width="1.5" stroke-linejoin="round"/>
+          <polygon points="24,-14 0,0 0,28 24,14" fill="#0f172a" fill-opacity="0.9" stroke="#60a5fa" stroke-opacity="0.4" stroke-width="1.5" stroke-linejoin="round"/>
         </g>
       </g>
 
-      <!-- Subtle minimal gamepad chip resting at bottom-right corner -->
-      <g transform="translate(144, 134)">
-        <rect x="0" y="0" width="112" height="32" rx="16" fill="#131b26" stroke="#2a3648" stroke-width="1.2"/>
-        <!-- D-pad -->
-        <path d="M20 12 V20 M16 16 H24" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
-        <!-- Action buttons -->
-        <circle cx="38" cy="14" r="1.6" fill="#60a5fa"/>
-        <circle cx="43" cy="18" r="1.6" fill="#34d399"/>
-        <text x="56" y="20" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#cbd5e1">WEB+3D</text>
+      <!-- Minimal icon-only gamepad pill (no tiny unreadable text) -->
+      <g transform="translate(166, 128)">
+        <rect x="0" y="0" width="48" height="28" rx="14" fill="#141c28" stroke="#2c394d" stroke-width="1.2"/>
+        <path d="M16 10.5 V17.5 M12.5 14 H19.5" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="31" cy="12" r="1.8" fill="#60a5fa"/>
+        <circle cx="36" cy="16" r="1.8" fill="#34d399"/>
       </g>
     </g>
   </g>
 
-  <rect x="1" y="1" width="1198" height="230" rx="16" fill="none" stroke="#242e3d" stroke-width="1.2"/>
+  <rect x="1" y="1" width="838" height="208" rx="14" fill="none" stroke="#253042" stroke-width="1.2"/>
 </svg>
