@@ -19,7 +19,7 @@ const thiago = {
 ```
 
 <p align="center">
-  <img src="./assets/title-projects-v2.svg" width="100%" alt="Projects" />
+  <img src="./assets/title-projects-anim.gif" width="100%" alt="Projects" />
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ const thiago = {
 </p>
 
 <p align="center">
-  <img src="./assets/title-stack-v2.svg" width="100%" alt="Stack" />
+  <img src="./assets/title-stack-anim.gif" width="100%" alt="Stack" />
 </p>
 
 <p align="center">
