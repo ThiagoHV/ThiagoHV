@@ -14,7 +14,7 @@
 const thiago = {
   role: "Web & Indie Game Developer",
   focus: ["web apps", "browser tools", "3D games"],
-  currently: "building ActionRPG in Godot 4",
+  currently: "building Echoes of the Fallen in Godot 4",
 };
 ```
 
@@ -60,13 +60,13 @@ const thiago = {
       &nbsp;<a href="https://react.dev" title="React"><img src="./assets/tech-react.svg" width="34" height="34" alt="React" /></a>&nbsp;&nbsp;<a href="https://www.typescriptlang.org" title="TypeScript"><img src="./assets/tech-typescript.svg" width="34" height="34" alt="TypeScript" /></a>&nbsp;&nbsp;<a href="https://vite.dev" title="Vite"><img src="./assets/tech-vite.svg" width="34" height="34" alt="Vite" /></a>&nbsp;&nbsp;<a href="https://supabase.com" title="Supabase"><img src="./assets/tech-supabase.svg" width="34" height="34" alt="Supabase" /></a>&nbsp;&nbsp;<a href="https://vercel.com" title="Vercel"><img src="./assets/tech-vercel.svg" width="34" height="34" alt="Vercel" /></a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/proj-actionrpg.svg" width="100%" alt="ActionRPG" />
+      <img src="./assets/proj-echoes.svg" width="100%" alt="Echoes of the Fallen" />
       <br />
       &nbsp;<a href="https://godotengine.org" title="Godot Engine"><img src="./assets/tech-godot.svg" width="34" height="34" alt="Godot Engine" /></a>&nbsp;&nbsp;<a href="https://www.blender.org" title="Blender"><img src="./assets/tech-blender.svg" width="34" height="34" alt="Blender" /></a>&nbsp;&nbsp;<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" title="C#"><img src="./assets/tech-csharp.svg" width="34" height="34" alt="C#" /></a>
       <details>
-        <summary><sub><code>preview · Cinzas do Colosso</code></sub></summary>
+        <summary><sub><code>preview · Echoes of the Fallen</code></sub></summary>
         <br />
-        <img src="./assets/preview-actionrpg.gif" width="100%" alt="ActionRPG — Cinzas do Colosso gameplay preview" />
+        <img src="./assets/preview-echoes.gif" width="100%" alt="Echoes of the Fallen gameplay preview" />
       </details>
     </td>
   </tr>

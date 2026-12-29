@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="389" height="98" viewBox="0 0 389 98" role="img" aria-label="ActionRPG">
+<svg xmlns="http://www.w3.org/2000/svg" width="389" height="98" viewBox="0 0 389 98" role="img" aria-label="Echoes of the Fallen">
   <defs>
-    <clipPath id="cl-actionrpg">
+    <clipPath id="cl-echoes">
       <rect x="0" y="0" width="389" height="98"/>
     </clipPath>
-    <radialGradient id="gl-actionrpg" cx="96%" cy="0%" r="54%">
+    <radialGradient id="gl-echoes" cx="96%" cy="0%" r="54%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
       <stop offset="50%" stop-color="#cbd5e1" stop-opacity="0.025"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
     <style>
-      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #f4f6f9; letter-spacing: -0.4px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 18.5px; font-weight: 700; fill: #f4f6f9; letter-spacing: -0.4px; }
       .desc  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; fill: #9ba3b0; }
       .arr   { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 17px; font-weight: 500; fill: #94a3b8; }
       .wip   { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #e6edf3; letter-spacing: 0.6px; }
     </style>
   </defs>
 
-  <g clip-path="url(#cl-actionrpg)">
-    <rect x="0" y="0" width="389" height="98" fill="url(#gl-actionrpg)"/>
+  <g clip-path="url(#cl-echoes)">
+    <rect x="0" y="0" width="389" height="98" fill="url(#gl-echoes)"/>
     <!-- Subtle pure-white curved black-hole horizon arcs in top-right -->
     <circle cx="396" cy="-16" r="70" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.2"/>
     <circle cx="396" cy="-16" r="86" fill="none" stroke="#cbd5e1" stroke-opacity="0.055" stroke-width="1"/>
   </g>
 
-  <text x="4" y="25" class="title">ActionRPG</text>
+  <text x="4" y="25" class="title">Echoes of the Fallen</text>
   <rect x="321" y="7" width="62" height="24" rx="12" fill="#11161f" stroke="#2a3444" stroke-width="1"/>
   <circle cx="335" cy="19" r="2.7" fill="#ffffff"/>
   <text x="344" y="23" class="wip">WIP</text>
