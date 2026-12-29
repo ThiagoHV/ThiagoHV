@@ -24,9 +24,10 @@
   </g>
 
   <text x="4" y="25" class="title">Echoes of the Fallen</text>
-  <rect x="321" y="7" width="62" height="24" rx="12" fill="#11161f" stroke="#2a3444" stroke-width="1"/>
-  <circle cx="335" cy="19" r="2.7" fill="#ffffff"/>
-  <text x="344" y="23" class="wip">WIP</text>
+  <rect x="295" y="7" width="60" height="24" rx="12" fill="#11161f" stroke="#2a3444" stroke-width="1"/>
+  <circle cx="309" cy="19" r="2.7" fill="#ffffff"/>
+  <text x="318" y="23" class="wip">WIP</text>
+  <text x="372" y="25" class="arr">↗</text>
 
   <text x="4" y="55" class="desc">3D dark-fantasy action RPG with melee</text>
   <text x="4" y="76" class="desc">combat, directional parry &amp; bosses.</text>
