@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="LinkedIn">
+  <defs>
+    <radialGradient id="liBg" cx="65%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#161c26"/>
+      <stop offset="58%" stop-color="#0a0d12"/>
+      <stop offset="100%" stop-color="#06080c"/>
+    </radialGradient>
+    <radialGradient id="liAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#0a66c2" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0a0d12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="liRim" x1="15%" y1="10%" x2="80%" y2="85%">
+      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0.52"/>
+      <stop offset="35%" stop-color="#cbd5e1" stop-opacity="0.22"/>
+      <stop offset="72%" stop-color="#1f2733" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1b212a" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <circle cx="48" cy="48" r="46.5" fill="url(#liBg)" stroke="url(#liRim)" stroke-width="1.6"/>
+  <circle cx="48" cy="48" r="44" fill="url(#liAura)"/>
+  <!-- Clean refined LinkedIn mark -->
+  <g transform="translate(27, 27)">
+    <rect x="0" y="0" width="42" height="42" rx="9" fill="#0a66c2"/>
+    <circle cx="12.6" cy="13.0" r="3.2" fill="#f8fafc"/>
+    <rect x="9.8" y="18.6" width="5.7" height="15.8" rx="1.1" fill="#f8fafc"/>
+    <path d="M19.3 18.6 H24.8 V21.1 C25.9 19.4 27.8 18.2 30.4 18.2 C34.6 18.2 36.5 20.8 36.5 25.6 V34.4 H30.8 V26.6 C30.8 24.2 29.8 22.8 27.8 22.8 C25.8 22.8 24.9 24.3 24.9 26.6 V34.4 H19.3 Z" fill="#f8fafc"/>
+  </g>
+</svg>
