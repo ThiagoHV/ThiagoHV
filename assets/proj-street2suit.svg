@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="389" height="98" viewBox="0 0 389 98" role="img" aria-label="Street2Suit">
+  <defs>
+    <clipPath id="cl-street2suit">
+      <rect x="0" y="0" width="389" height="98"/>
+    </clipPath>
+    <radialGradient id="gl-street2suit" cx="96%" cy="0%" r="54%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#cbd5e1" stop-opacity="0.025"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #f4f6f9; letter-spacing: -0.4px; }
+      .desc  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; fill: #9ba3b0; }
+      .arr   { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 17px; font-weight: 500; fill: #94a3b8; }
+      .wip   { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #e6edf3; letter-spacing: 0.6px; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cl-street2suit)">
+    <rect x="0" y="0" width="389" height="98" fill="url(#gl-street2suit)"/>
+    <!-- Subtle pure-white curved black-hole horizon arcs in top-right -->
+    <circle cx="396" cy="-16" r="70" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.2"/>
+    <circle cx="396" cy="-16" r="86" fill="none" stroke="#cbd5e1" stroke-opacity="0.055" stroke-width="1"/>
+  </g>
+
+  <text x="4" y="25" class="title">Street2Suit</text>
+  <text x="383" y="25" text-anchor="end" class="arr">↗</text>
+
+  <text x="4" y="55" class="desc">Dual-world English learning platform</text>
+  <text x="4" y="76" class="desc">with spaced repetition &amp; speech drills.</text>
+
+  <line x1="4" y1="93" x2="385" y2="93" stroke="#1b222e" stroke-width="1"/>
+</svg>

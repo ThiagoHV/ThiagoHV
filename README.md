@@ -22,13 +22,50 @@ const thiago = {
   <img src="./assets/header-projects.svg" width="100%" alt="Projects" />
 </p>
 
-<p align="center">
-  <a href="https://boraelo.vercel.app"><img src="./assets/card-boraelo-v3.svg" width="49%" alt="BoraElo" /></a>&nbsp;&nbsp;<a href="https://zerolosses.vercel.app"><img src="./assets/card-zerolosses-v3.svg" width="49%" alt="ZeroLosses" /></a>
-  <br />
-  <a href="https://zero-distance-git.vercel.app"><img src="./assets/card-zerodistance-v3.svg" width="49%" alt="ZeroDistance" /></a>&nbsp;&nbsp;<a href="https://project-chaos-thiagohv.vercel.app"><img src="./assets/card-projectchaos-v3.svg" width="49%" alt="ProjectChaos" /></a>
-  <br />
-  <a href="https://street2suit.vercel.app"><img src="./assets/card-street2suit-v3.svg" width="49%" alt="Street2Suit" /></a>&nbsp;&nbsp;<img src="./assets/card-actionrpg-v4.svg" width="49%" alt="ActionRPG" />
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://boraelo.vercel.app" title="Abrir BoraElo"><img src="./assets/proj-boraelo.svg" width="100%" alt="BoraElo" /></a>
+      <br />
+      &nbsp;<a href="https://react.dev" title="React"><img src="./assets/tech-react.svg" width="34" height="34" alt="React" /></a>&nbsp;&nbsp;<a href="https://www.typescriptlang.org" title="TypeScript"><img src="./assets/tech-typescript.svg" width="34" height="34" alt="TypeScript" /></a>&nbsp;&nbsp;<a href="https://vite.dev" title="Vite"><img src="./assets/tech-vite.svg" width="34" height="34" alt="Vite" /></a>&nbsp;&nbsp;<a href="https://livekit.io" title="LiveKit"><img src="./assets/tech-livekit.svg" width="34" height="34" alt="LiveKit" /></a>&nbsp;&nbsp;<a href="https://supabase.com" title="Supabase"><img src="./assets/tech-supabase.svg" width="34" height="34" alt="Supabase" /></a>&nbsp;&nbsp;<a href="https://vercel.com" title="Vercel"><img src="./assets/tech-vercel.svg" width="34" height="34" alt="Vercel" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://zerolosses.vercel.app" title="Abrir ZeroLosses"><img src="./assets/proj-zerolosses.svg" width="100%" alt="ZeroLosses" /></a>
+      <br />
+      &nbsp;<a href="https://react.dev" title="React"><img src="./assets/tech-react.svg" width="34" height="34" alt="React" /></a>&nbsp;&nbsp;<a href="https://www.typescriptlang.org" title="TypeScript"><img src="./assets/tech-typescript.svg" width="34" height="34" alt="TypeScript" /></a>&nbsp;&nbsp;<a href="https://vite.dev" title="Vite"><img src="./assets/tech-vite.svg" width="34" height="34" alt="Vite" /></a>&nbsp;&nbsp;<a href="https://ffmpeg.org" title="FFmpeg"><img src="./assets/tech-ffmpeg.svg" width="34" height="34" alt="FFmpeg" /></a>&nbsp;&nbsp;<a href="https://vercel.com" title="Vercel"><img src="./assets/tech-vercel.svg" width="34" height="34" alt="Vercel" /></a>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://zero-distance-git.vercel.app" title="Abrir ZeroDistance"><img src="./assets/proj-zerodistance.svg" width="100%" alt="ZeroDistance" /></a>
+      <br />
+      &nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="./assets/tech-javascript.svg" width="34" height="34" alt="JavaScript" /></a>&nbsp;&nbsp;<a href="https://threejs.org" title="Three.js"><img src="./assets/tech-threejs.svg" width="34" height="34" alt="Three.js" /></a>&nbsp;&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="./assets/tech-html5.svg" width="34" height="34" alt="HTML5" /></a>&nbsp;&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="./assets/tech-css3.svg" width="34" height="34" alt="CSS3" /></a>&nbsp;&nbsp;<a href="https://vercel.com" title="Vercel"><img src="./assets/tech-vercel.svg" width="34" height="34" alt="Vercel" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://project-chaos-thiagohv.vercel.app" title="Abrir ProjectChaos"><img src="./assets/proj-projectchaos.svg" width="100%" alt="ProjectChaos" /></a>
+      <br />
+      &nbsp;<a href="https://godotengine.org" title="Godot Engine"><img src="./assets/tech-godot.svg" width="34" height="34" alt="Godot Engine" /></a>&nbsp;&nbsp;<a href="https://webassembly.org" title="WebAssembly"><img src="./assets/tech-wasm.svg" width="34" height="34" alt="WebAssembly" /></a>&nbsp;&nbsp;<a href="https://supabase.com" title="Supabase"><img src="./assets/tech-supabase.svg" width="34" height="34" alt="Supabase" /></a>&nbsp;&nbsp;<a href="https://vercel.com" title="Vercel"><img src="./assets/tech-vercel.svg" width="34" height="34" alt="Vercel" /></a>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://street2suit.vercel.app" title="Abrir Street2Suit"><img src="./assets/proj-street2suit.svg" width="100%" alt="Street2Suit" /></a>
+      <br />
+      &nbsp;<a href="https://react.dev" title="React"><img src="./assets/tech-react.svg" width="34" height="34" alt="React" /></a>&nbsp;&nbsp;<a href="https://www.typescriptlang.org" title="TypeScript"><img src="./assets/tech-typescript.svg" width="34" height="34" alt="TypeScript" /></a>&nbsp;&nbsp;<a href="https://vite.dev" title="Vite"><img src="./assets/tech-vite.svg" width="34" height="34" alt="Vite" /></a>&nbsp;&nbsp;<a href="https://supabase.com" title="Supabase"><img src="./assets/tech-supabase.svg" width="34" height="34" alt="Supabase" /></a>&nbsp;&nbsp;<a href="https://vercel.com" title="Vercel"><img src="./assets/tech-vercel.svg" width="34" height="34" alt="Vercel" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/proj-actionrpg.svg" width="100%" alt="ActionRPG" />
+      <br />
+      &nbsp;<a href="https://godotengine.org" title="Godot Engine"><img src="./assets/tech-godot.svg" width="34" height="34" alt="Godot Engine" /></a>&nbsp;&nbsp;<a href="https://www.blender.org" title="Blender"><img src="./assets/tech-blender.svg" width="34" height="34" alt="Blender" /></a>&nbsp;&nbsp;<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" title="C#"><img src="./assets/tech-csharp.svg" width="34" height="34" alt="C#" /></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="./assets/divider-horizon-v3.gif" width="100%" alt="" />
