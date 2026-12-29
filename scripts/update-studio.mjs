@@ -6,13 +6,13 @@ const apps = [
     name: 'BoraElo',
     url: 'https://boraelo.vercel.app',
     about: 'Video, voice, screen share, files & synced music rooms for up to 20 users',
-    stack: '`React` `LiveKit` `WebRTC` `Supabase`',
+    stack: '`React` `LiveKit` `Supabase`',
   },
   {
     name: 'ZeroLosses',
     url: 'https://zerolosses.vercel.app',
-    about: 'Unlimited 100% local browser video compressor & universal file converter',
-    stack: '`TypeScript` `WebCodecs` `FFmpeg.wasm`',
+    about: 'Unlimited local browser video compressor & universal file converter',
+    stack: '`TypeScript` `WebCodecs` `FFmpeg`',
   },
   {
     name: 'ZeroDistance',
@@ -23,13 +23,13 @@ const apps = [
   {
     name: 'ProjectChaos',
     url: 'https://project-chaos-thiagohv.vercel.app',
-    about: 'Fast-paced Godot action game exported to WebAssembly with cloud saves',
-    stack: '`Godot` `GDScript` `WASM` `Supabase`',
+    about: 'Godot action game exported to WebAssembly with cloud saves',
+    stack: '`Godot` `GDScript` `WASM`',
   },
   {
     name: 'Street2Suit',
     url: 'https://street2suit.vercel.app',
-    about: 'Dual-world English learning web app with spaced repetition & speech drills',
+    about: 'Dual-world English learning app with spaced repetition & speech drills',
     stack: '`React` `TypeScript` `Supabase`',
   },
 ];
@@ -55,13 +55,13 @@ const results = await Promise.all(apps.map(async (app) => ({ ...app, check: awai
 
 const rows = results.map((r) => {
   const badge = r.check.ok
-    ? `\`🟢 ${r.check.ms}ms\``
-    : `\`🟠 HTTP ${r.check.status || 'ERR'}\``;
+    ? `\`live · ${r.check.ms}ms\``
+    : `\`down · ${r.check.status || 'err'}\``;
   return `| [**${r.name}**](${r.url}) | ${badge} | ${r.about} | ${r.stack} |`;
 });
 
 rows.push(
-  `| **ActionRPG** | \`🛠️ In Dev\` | 3D dark-fantasy action RPG with melee combat, parry/dodge & boss fights | \`Godot 4\` \`GDScript\` \`3D\` |`
+  `| **ActionRPG** | \`wip\` | 3D dark-fantasy action RPG with melee combat, parry & bosses | \`Godot 4\` \`GDScript\` \`3D\` |`
 );
 
 const onlineCount = results.filter((r) => r.check.ok).length;
@@ -69,11 +69,11 @@ const nowUtc = new Date().toISOString().replace('T', ' ').slice(0, 16) + ' UTC';
 
 const block = [
   '<!-- STUDIO:START -->',
-  '| Project | Live Status | What it does | Stack |',
+  '| Project | Status | About | Stack |',
   '| :--- | :--- | :--- | :--- |',
   ...rows,
   '',
-  `<sub>⚡ **${onlineCount}/${apps.length} live apps online** · Auto-monitored daily via GitHub Actions · Last check: ${nowUtc}</sub>`,
+  `<sub>${onlineCount}/${apps.length} live · checked daily via GitHub Actions · ${nowUtc}</sub>`,
   '<!-- STUDIO:END -->',
 ].join('\n');
 
@@ -84,5 +84,5 @@ if (updated === current) {
   console.log('No README changes.');
 } else {
   fs.writeFileSync(readmePath, updated, 'utf8');
-  console.log(`Updated README.md (${onlineCount}/${apps.length} online at ${nowUtc})`);
+  console.log(`Updated README.md (${onlineCount}/${apps.length} live at ${nowUtc})`);
 }
