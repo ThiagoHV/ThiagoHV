@@ -19,15 +19,15 @@ const thiago = {
 ```
 
 <p align="center">
-  <img src="./assets/title-projects.svg" width="100%" alt="Projects" />
+  <img src="./assets/title-projects-v2.svg" width="100%" alt="Projects" />
 </p>
 
 <p align="center">
-  <a href="https://boraelo.vercel.app"><img src="./assets/card-boraelo-v2.svg" width="49%" alt="BoraElo" /></a>&nbsp;&nbsp;<a href="https://zerolosses.vercel.app"><img src="./assets/card-zerolosses-v2.svg" width="49%" alt="ZeroLosses" /></a>
+  <a href="https://boraelo.vercel.app"><img src="./assets/card-boraelo-v3.svg" width="49%" alt="BoraElo" /></a>&nbsp;&nbsp;<a href="https://zerolosses.vercel.app"><img src="./assets/card-zerolosses-v3.svg" width="49%" alt="ZeroLosses" /></a>
   <br />
-  <a href="https://zero-distance-git.vercel.app"><img src="./assets/card-zerodistance-v2.svg" width="49%" alt="ZeroDistance" /></a>&nbsp;&nbsp;<a href="https://project-chaos-thiagohv.vercel.app"><img src="./assets/card-projectchaos-v2.svg" width="49%" alt="ProjectChaos" /></a>
+  <a href="https://zero-distance-git.vercel.app"><img src="./assets/card-zerodistance-v3.svg" width="49%" alt="ZeroDistance" /></a>&nbsp;&nbsp;<a href="https://project-chaos-thiagohv.vercel.app"><img src="./assets/card-projectchaos-v3.svg" width="49%" alt="ProjectChaos" /></a>
   <br />
-  <a href="https://street2suit.vercel.app"><img src="./assets/card-street2suit-v2.svg" width="49%" alt="Street2Suit" /></a>&nbsp;&nbsp;<img src="./assets/card-actionrpg-v2.svg" width="49%" alt="ActionRPG" />
+  <a href="https://street2suit.vercel.app"><img src="./assets/card-street2suit-v3.svg" width="49%" alt="Street2Suit" /></a>&nbsp;&nbsp;<img src="./assets/card-actionrpg-v3.svg" width="49%" alt="ActionRPG" />
 </p>
 
 <p align="center">
@@ -35,9 +35,9 @@ const thiago = {
 </p>
 
 <p align="center">
-  <img src="./assets/title-stack.svg" width="100%" alt="Stack" />
+  <img src="./assets/title-stack-v2.svg" width="100%" alt="Stack" />
 </p>
 
 <p align="center">
-  <img src="./assets/stack-v2.svg" width="100%" alt="Tech Stack" />
+  <img src="./assets/stack-v3.svg" width="100%" alt="Tech Stack" />
 </p>

@@ -1,57 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="407" height="156" viewBox="0 0 407 156" role="img" aria-label="BoraElo">
+<svg xmlns="http://www.w3.org/2000/svg" width="407" height="156" viewBox="0 0 407 156" role="img" aria-label="ZeroLosses">
   <defs>
-    <clipPath id="clip-boraelo">
+    <clipPath id="clip3-zerolosses">
       <rect x="1" y="1" width="405" height="154" rx="15"/>
     </clipPath>
-    <radialGradient id="bh-boraelo" cx="98%" cy="4%" r="58%">
-      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.11"/>
+    <radialGradient id="bh3-zerolosses" cx="98%" cy="4%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
       <stop offset="45%" stop-color="#cbd5e1" stop-opacity="0.03"/>
       <stop offset="100%" stop-color="#0a0d12" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="rim-boraelo" x1="15%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="rim3-zerolosses" x1="15%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#1b212a" stop-opacity="0"/>
-      <stop offset="62%" stop-color="#cbd5e1" stop-opacity="0.22"/>
-      <stop offset="86%" stop-color="#f2cf88" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#cbd5e1" stop-opacity="0.22"/>
+      <stop offset="86%" stop-color="#ffffff" stop-opacity="0.42"/>
       <stop offset="100%" stop-color="#1b212a" stop-opacity="0"/>
     </linearGradient>
     <style>
       .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #f4f6f9; letter-spacing: -0.4px; }
       .desc  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; fill: #9ba3b0; }
-      .arr   { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 17px; font-weight: 500; fill: #7d8590; }
-      .wip   { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: #f2cf88; letter-spacing: 0.6px; }
+      .arr   { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 17px; font-weight: 500; fill: #94a3b8; }
+      .wip   { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #e6edf3; letter-spacing: 0.6px; }
     </style>
   </defs>
 
-  <!-- Deep obsidian card matching black-hole banner -->
   <rect x="0.75" y="0.75" width="405.5" height="154.5" rx="16" fill="#0a0d12" stroke="#1b212a" stroke-width="1.2"/>
-  <g clip-path="url(#clip-boraelo)">
-    <rect x="1" y="1" width="405" height="154" fill="url(#bh-boraelo)"/>
-    <!-- Subtle curved black-hole horizon arc echoing the banner -->
-    <circle cx="418" cy="-14" r="76" fill="none" stroke="#f2cf88" stroke-opacity="0.09" stroke-width="1.2"/>
-    <circle cx="418" cy="-14" r="92" fill="none" stroke="#cbd5e1" stroke-opacity="0.05" stroke-width="1"/>
+  <g clip-path="url(#clip3-zerolosses)">
+    <rect x="1" y="1" width="405" height="154" fill="url(#bh3-zerolosses)"/>
+    <!-- Pure white/silver curved event-horizon arcs -->
+    <circle cx="418" cy="-14" r="76" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.2"/>
+    <circle cx="418" cy="-14" r="92" fill="none" stroke="#cbd5e1" stroke-opacity="0.06" stroke-width="1"/>
   </g>
-  <rect x="24" y="1" width="359" height="1.1" fill="url(#rim-boraelo)"/>
+  <rect x="24" y="1" width="359" height="1.1" fill="url(#rim3-zerolosses)"/>
 
-  <!-- Big crisp title + minimal top-right arrow / WIP -->
-  <text x="22" y="36" class="title">BoraElo</text>
+  <text x="22" y="36" class="title">ZeroLosses</text>
   <text x="383" y="35" text-anchor="end" class="arr">↗</text>
 
-  <!-- Generous readable 14px 2-line description -->
-  <text x="22" y="67" class="desc">Video, voice, screen share, files &amp;</text>
-  <text x="22" y="88" class="desc">synced music rooms for up to 20 users.</text>
+  <text x="22" y="67" class="desc">Unlimited local browser video compressor</text>
+  <text x="22" y="88" class="desc">&amp; universal file format converter.</text>
 
-  <!-- Hairline separator + official tool logos used in this project -->
   <line x1="22" y1="101" x2="385" y2="101" stroke="#151b24" stroke-width="1"/>
   <rect x="22" y="110" width="32" height="32" rx="9" fill="#0f141d" stroke="#1d2532" stroke-width="1"/>
   <svg x="28" y="116" width="20" height="20" viewBox="0 0 128 128"><g fill="#61DAFB"><circle cx="64" cy="64" r="11.4"/><path d="M107.3 45.2c-2.2-.8-4.5-1.6-6.9-2.3.6-2.4 1.1-4.8 1.5-7.1 2.1-13.2-.2-22.5-6.6-26.1-1.9-1.1-4-1.6-6.4-1.6-7 0-15.9 5.2-24.9 13.9-9-8.7-17.9-13.9-24.9-13.9-2.4 0-4.5.5-6.4 1.6-6.4 3.7-8.7 13-6.6 26.1.4 2.3.9 4.7 1.5 7.1-2.4.7-4.7 1.4-6.9 2.3C8.2 50 1.4 56.6 1.4 64s6.9 14 19.3 18.8c2.2.8 4.5 1.6 6.9 2.3-.6 2.4-1.1 4.8-1.5 7.1-2.1 13.2.2 22.5 6.6 26.1 1.9 1.1 4 1.6 6.4 1.6 7.1 0 16-5.2 24.9-13.9 9 8.7 17.9 13.9 24.9 13.9 2.4 0 4.5-.5 6.4-1.6 6.4-3.7 8.7-13 6.6-26.1-.4-2.3-.9-4.7-1.5-7.1 2.4-.7 4.7-1.4 6.9-2.3 12.5-4.8 19.3-11.4 19.3-18.8s-6.8-14-19.3-18.8zM92.5 14.7c4.1 2.4 5.5 9.8 3.8 20.3-.3 2.1-.8 4.3-1.4 6.6-5.2-1.2-10.7-2-16.5-2.5-3.4-4.8-6.9-9.1-10.4-13 7.4-7.3 14.9-12.3 21-12.3 1.3 0 2.5.3 3.5.9zM81.3 74c-1.8 3.2-3.9 6.4-6.1 9.6-3.7.3-7.4.4-11.2.4-3.9 0-7.6-.1-11.2-.4-2.2-3.2-4.2-6.4-6-9.6-1.9-3.3-3.7-6.7-5.3-10 1.6-3.3 3.4-6.7 5.3-10 1.8-3.2 3.9-6.4 6.1-9.6 3.7-.3 7.4-.4 11.2-.4 3.9 0 7.6.1 11.2.4 2.2 3.2 4.2 6.4 6 9.6 1.9 3.3 3.7 6.7 5.3 10-1.7 3.3-3.4 6.6-5.3 10zm8.3-3.3c1.5 3.5 2.7 6.9 3.8 10.3-3.4.8-7 1.4-10.8 1.9 1.2-1.9 2.5-3.9 3.6-6 1.2-2.1 2.3-4.2 3.4-6.2zM64 97.8c-2.4-2.6-4.7-5.4-6.9-8.3 2.3.1 4.6.2 6.9.2 2.3 0 4.6-.1 6.9-.2-2.2 2.9-4.5 5.7-6.9 8.3zm-18.6-15c-3.8-.5-7.4-1.1-10.8-1.9 1.1-3.3 2.3-6.8 3.8-10.3 1.1 2 2.2 4.1 3.4 6.1 1.2 2.2 2.4 4.1 3.6 6.1zm-7-25.5c-1.5-3.5-2.7-6.9-3.8-10.3 3.4-.8 7-1.4 10.8-1.9-1.2 1.9-2.5 3.9-3.6 6-1.2 2.1-2.3 4.2-3.4 6.2zM64 30.2c2.4 2.6 4.7 5.4 6.9 8.3-2.3-.1-4.6-.2-6.9-.2-2.3 0-4.6.1-6.9.2 2.2-2.9 4.5-5.7 6.9-8.3zm22.2 21l-3.6-6c3.8.5 7.4 1.1 10.8 1.9-1.1 3.3-2.3 6.8-3.8 10.3-1.1-2.1-2.2-4.2-3.4-6.2zM31.7 35c-1.7-10.5-.3-17.9 3.8-20.3 1-.6 2.2-.9 3.5-.9 6 0 13.5 4.9 21 12.3-3.5 3.8-7 8.2-10.4 13-5.8.5-11.3 1.4-16.5 2.5-.6-2.3-1-4.5-1.4-6.6zM7 64c0-4.7 5.7-9.7 15.7-13.4 2-.8 4.2-1.5 6.4-2.1 1.6 5 3.6 10.3 6 15.6-2.4 5.3-4.5 10.5-6 15.5C15.3 75.6 7 69.6 7 64zm28.5 49.3c-4.1-2.4-5.5-9.8-3.8-20.3.3-2.1.8-4.3 1.4-6.6 5.2 1.2 10.7 2 16.5 2.5 3.4 4.8 6.9 9.1 10.4 13-7.4 7.3-14.9 12.3-21 12.3-1.3 0-2.5-.3-3.5-.9zM96.3 93c1.7 10.5.3 17.9-3.8 20.3-1 .6-2.2.9-3.5.9-6 0-13.5-4.9-21-12.3 3.5-3.8 7-8.2 10.4-13 5.8-.5 11.3-1.4 16.5-2.5.6 2.3 1 4.5 1.4 6.6zm9-15.6c-2 .8-4.2 1.5-6.4 2.1-1.6-5-3.6-10.3-6-15.6 2.4-5.3 4.5-10.5 6-15.5 13.8 4 22.1 10 22.1 15.6 0 4.7-5.8 9.7-15.7 13.4z"/></g></svg>
   <rect x="62" y="110" width="32" height="32" rx="9" fill="#0f141d" stroke="#1d2532" stroke-width="1"/>
   <svg x="68" y="116" width="20" height="20" viewBox="0 0 128 128"><path fill="#fff" d="M22.67 47h99.67v73.67H22.67z"/><path data-name="original" fill="#007acc" d="M1.5 63.91v62.5h125v-125H1.5zm100.73-5a15.56 15.56 0 017.82 4.5 20.58 20.58 0 013 4c0 .16-5.4 3.81-8.69 5.85-.12.08-.6-.44-1.13-1.23a7.09 7.09 0 00-5.87-3.53c-3.79-.26-6.23 1.73-6.21 5a4.58 4.58 0 00.54 2.34c.83 1.73 2.38 2.76 7.24 4.86 8.95 3.85 12.78 6.39 15.16 10 2.66 4 3.25 10.46 1.45 15.24-2 5.2-6.9 8.73-13.83 9.9a38.32 38.32 0 01-9.52-.1 23 23 0 01-12.72-6.63c-1.15-1.27-3.39-4.58-3.25-4.82a9.34 9.34 0 011.15-.73L82 101l3.59-2.08.75 1.11a16.78 16.78 0 004.74 4.54c4 2.1 9.46 1.81 12.16-.62a5.43 5.43 0 00.69-6.92c-1-1.39-3-2.56-8.59-5-6.45-2.78-9.23-4.5-11.77-7.24a16.48 16.48 0 01-3.43-6.25 25 25 0 01-.22-8c1.33-6.23 6-10.58 12.82-11.87a31.66 31.66 0 019.49.26zm-29.34 5.24v5.12H56.66v46.23H45.15V69.26H28.88v-5a49.19 49.19 0 01.12-5.17C29.08 59 39 59 51 59h21.83z"/></svg>
   <rect x="102" y="110" width="32" height="32" rx="9" fill="#0f141d" stroke="#1d2532" stroke-width="1"/>
-  <svg x="108" y="116" width="20" height="20" viewBox="0 0 128 128"><defs><linearGradient id="c_boraelo_2_vite_a" x1="6" x2="235" y1="33" y2="344" gradientTransform="translate(0 .937) scale(.3122)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#41d1ff"/><stop offset="1" stop-color="#bd34fe"/></linearGradient><linearGradient id="c_boraelo_2_vite_b" x1="194.651" x2="236.076" y1="8.818" y2="292.989" gradientTransform="translate(0 .937) scale(.3122)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffea83"/><stop offset=".083" stop-color="#ffdd35"/><stop offset="1" stop-color="#ffa800"/></linearGradient></defs><path fill="url(#c_boraelo_2_vite_a)" d="M124.766 19.52 67.324 122.238c-1.187 2.121-4.234 2.133-5.437.024L3.305 19.532c-1.313-2.302.652-5.087 3.261-4.622L64.07 25.187a3.09 3.09 0 0 0 1.11 0l56.3-10.261c2.598-.473 4.575 2.289 3.286 4.594Zm0 0"/><path fill="url(#c_boraelo_2_vite_b)" d="M91.46 1.43 48.954 9.758a1.56 1.56 0 0 0-1.258 1.437l-2.617 44.168a1.563 1.563 0 0 0 1.91 1.614l11.836-2.735a1.562 1.562 0 0 1 1.88 1.836l-3.517 17.219a1.562 1.562 0 0 0 1.985 1.805l7.308-2.223c1.133-.344 2.223.652 1.985 1.812l-5.59 27.047c-.348 1.692 1.902 2.614 2.84 1.164l.625-.968 34.64-69.13c.582-1.16-.421-2.48-1.69-2.234l-12.185 2.352a1.558 1.558 0 0 1-1.793-1.965l7.95-27.562A1.56 1.56 0 0 0 91.46 1.43Zm0 0"/></svg>
+  <svg x="108" y="116" width="20" height="20" viewBox="0 0 128 128"><defs><linearGradient id="c3_zerolosses_2_vite_a" x1="6" x2="235" y1="33" y2="344" gradientTransform="translate(0 .937) scale(.3122)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#41d1ff"/><stop offset="1" stop-color="#bd34fe"/></linearGradient><linearGradient id="c3_zerolosses_2_vite_b" x1="194.651" x2="236.076" y1="8.818" y2="292.989" gradientTransform="translate(0 .937) scale(.3122)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffea83"/><stop offset=".083" stop-color="#ffdd35"/><stop offset="1" stop-color="#ffa800"/></linearGradient></defs><path fill="url(#c3_zerolosses_2_vite_a)" d="M124.766 19.52 67.324 122.238c-1.187 2.121-4.234 2.133-5.437.024L3.305 19.532c-1.313-2.302.652-5.087 3.261-4.622L64.07 25.187a3.09 3.09 0 0 0 1.11 0l56.3-10.261c2.598-.473 4.575 2.289 3.286 4.594Zm0 0"/><path fill="url(#c3_zerolosses_2_vite_b)" d="M91.46 1.43 48.954 9.758a1.56 1.56 0 0 0-1.258 1.437l-2.617 44.168a1.563 1.563 0 0 0 1.91 1.614l11.836-2.735a1.562 1.562 0 0 1 1.88 1.836l-3.517 17.219a1.562 1.562 0 0 0 1.985 1.805l7.308-2.223c1.133-.344 2.223.652 1.985 1.812l-5.59 27.047c-.348 1.692 1.902 2.614 2.84 1.164l.625-.968 34.64-69.13c.582-1.16-.421-2.48-1.69-2.234l-12.185 2.352a1.558 1.558 0 0 1-1.793-1.965l7.95-27.562A1.56 1.56 0 0 0 91.46 1.43Zm0 0"/></svg>
   <rect x="142" y="110" width="32" height="32" rx="9" fill="#0f141d" stroke="#1d2532" stroke-width="1"/>
-  <svg x="148" y="116" width="20" height="20" viewBox="0 0 24 24" fill="#e2e8f0"><path d="M0 0v24h14.4v-4.799h4.8V24H24v-4.8h-4.799v-4.8h-4.8v4.8H4.8V0H0zm14.4 14.4V9.602h4.801V4.8H24V0h-4.8v4.8h-4.8v4.8H9.6v4.8h4.8z"/></svg>
+  <svg x="148" y="116" width="20" height="20" viewBox="0 0 24 24" fill="#22c55e"><path d="M21.72 17.91V6.5l-.53-.49L9.05 18.52l-1.29-.06L24 1.53l-.33-.95-11.93 1-5.75 6.6v-.23l4.7-5.39-1.38-.77-9.11.77v2.85l1.91.46v.01l.19-.01-.56.66v10.6c.609-.126 1.22-.241 1.83-.36L14.12 5.22l.83-.04L0 21.44l9.67.82 1.35-.77 6.82-6.74v2.15l-5.72 5.57 11.26.95.35-.94v-3.16l-3.29-.18c.434-.403.858-.816 1.28-1.23z"/></svg>
   <rect x="182" y="110" width="32" height="32" rx="9" fill="#0f141d" stroke="#1d2532" stroke-width="1"/>
-  <svg x="188" y="116" width="20" height="20" viewBox="0 0 128 128"><defs><linearGradient id="c_boraelo_4_supabase_a" x1="53.974" x2="94.163" y1="54.974" y2="71.829" gradientTransform="translate(29.387 60.096) scale(1.1436)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#249361"/><stop offset="1" stop-color="#3ecf8e"/></linearGradient><linearGradient id="c_boraelo_4_supabase_b" x1="36.156" x2="54.484" y1="30.578" y2="65.081" gradientTransform="translate(29.387 60.096) scale(1.1436)" gradientUnits="userSpaceOnUse"><stop offset="0"/><stop offset="1" stop-opacity="0"/></linearGradient></defs><path fill="url(#c_boraelo_4_supabase_a)" d="M102.24 186.21c-3.267 4.117-9.904 1.862-9.977-3.397l-1.156-76.906h51.715c9.365 0 14.587 10.817 8.763 18.149z" transform="translate(-27.722 -60.338)"/><path fill="url(#c_boraelo_4_supabase_b)" fill-opacity=".2" d="M102.24 186.21c-3.267 4.117-9.904 1.862-9.977-3.397l-1.156-76.906h51.715c9.365 0 14.587 10.817 8.763 18.149z" transform="translate(-27.722 -60.338)"/><path fill="#3ecf8e" d="M53.484 2.128c3.267-4.117 9.905-1.862 9.977 3.396l.508 76.907H12.902c-9.365 0-14.587-10.817-8.764-18.149z"/></svg>
-  <rect x="222" y="110" width="32" height="32" rx="9" fill="#0f141d" stroke="#1d2532" stroke-width="1"/>
-  <svg x="228" y="116" width="20" height="20" viewBox="0 0 24 24" fill="#f4f6f9"><path d="m12 1.608 12 20.784H0Z"/></svg>
+  <svg x="188" y="116" width="20" height="20" viewBox="0 0 24 24" fill="#f4f6f9"><path d="m12 1.608 12 20.784H0Z"/></svg>
 </svg>

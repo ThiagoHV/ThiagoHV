@@ -1,46 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="407" height="156" viewBox="0 0 407 156" role="img" aria-label="ZeroDistance">
   <defs>
-    <clipPath id="clip-zerodistance">
+    <clipPath id="clip3-zerodistance">
       <rect x="1" y="1" width="405" height="154" rx="15"/>
     </clipPath>
-    <radialGradient id="bh-zerodistance" cx="98%" cy="4%" r="58%">
-      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.11"/>
+    <radialGradient id="bh3-zerodistance" cx="98%" cy="4%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
       <stop offset="45%" stop-color="#cbd5e1" stop-opacity="0.03"/>
       <stop offset="100%" stop-color="#0a0d12" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="rim-zerodistance" x1="15%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="rim3-zerodistance" x1="15%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#1b212a" stop-opacity="0"/>
-      <stop offset="62%" stop-color="#cbd5e1" stop-opacity="0.22"/>
-      <stop offset="86%" stop-color="#f2cf88" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#cbd5e1" stop-opacity="0.22"/>
+      <stop offset="86%" stop-color="#ffffff" stop-opacity="0.42"/>
       <stop offset="100%" stop-color="#1b212a" stop-opacity="0"/>
     </linearGradient>
     <style>
       .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #f4f6f9; letter-spacing: -0.4px; }
       .desc  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; fill: #9ba3b0; }
-      .arr   { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 17px; font-weight: 500; fill: #7d8590; }
-      .wip   { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: #f2cf88; letter-spacing: 0.6px; }
+      .arr   { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 17px; font-weight: 500; fill: #94a3b8; }
+      .wip   { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #e6edf3; letter-spacing: 0.6px; }
     </style>
   </defs>
 
-  <!-- Deep obsidian card matching black-hole banner -->
   <rect x="0.75" y="0.75" width="405.5" height="154.5" rx="16" fill="#0a0d12" stroke="#1b212a" stroke-width="1.2"/>
-  <g clip-path="url(#clip-zerodistance)">
-    <rect x="1" y="1" width="405" height="154" fill="url(#bh-zerodistance)"/>
-    <!-- Subtle curved black-hole horizon arc echoing the banner -->
-    <circle cx="418" cy="-14" r="76" fill="none" stroke="#f2cf88" stroke-opacity="0.09" stroke-width="1.2"/>
-    <circle cx="418" cy="-14" r="92" fill="none" stroke="#cbd5e1" stroke-opacity="0.05" stroke-width="1"/>
+  <g clip-path="url(#clip3-zerodistance)">
+    <rect x="1" y="1" width="405" height="154" fill="url(#bh3-zerodistance)"/>
+    <!-- Pure white/silver curved event-horizon arcs -->
+    <circle cx="418" cy="-14" r="76" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.2"/>
+    <circle cx="418" cy="-14" r="92" fill="none" stroke="#cbd5e1" stroke-opacity="0.06" stroke-width="1"/>
   </g>
-  <rect x="24" y="1" width="359" height="1.1" fill="url(#rim-zerodistance)"/>
+  <rect x="24" y="1" width="359" height="1.1" fill="url(#rim3-zerodistance)"/>
 
-  <!-- Big crisp title + minimal top-right arrow / WIP -->
   <text x="22" y="36" class="title">ZeroDistance</text>
   <text x="383" y="35" text-anchor="end" class="arr">↗</text>
 
-  <!-- Generous readable 14px 2-line description -->
   <text x="22" y="67" class="desc">3D tactical sniper FPS running directly</text>
   <text x="22" y="88" class="desc">in the browser with custom operators.</text>
 
-  <!-- Hairline separator + official tool logos used in this project -->
   <line x1="22" y1="101" x2="385" y2="101" stroke="#151b24" stroke-width="1"/>
   <rect x="22" y="110" width="32" height="32" rx="9" fill="#0f141d" stroke="#1d2532" stroke-width="1"/>
   <svg x="28" y="116" width="20" height="20" viewBox="0 0 128 128"><path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z"/><path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149-1.713 3.558-6.152 3.117-8.175 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z"/></svg>
