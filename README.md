@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/divider-horizon-v2.gif" width="100%" alt="" />
+  <img src="./assets/divider-horizon-v3.gif" width="100%" alt="" />
 </p>
 
 ```ts
@@ -31,7 +31,7 @@ const thiago = {
 </p>
 
 <p align="center">
-  <img src="./assets/divider-horizon-v2.gif" width="100%" alt="" />
+  <img src="./assets/divider-horizon-v3.gif" width="100%" alt="" />
 </p>
 
 <p align="center">
