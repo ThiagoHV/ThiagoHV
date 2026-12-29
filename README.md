@@ -1,11 +1,9 @@
 ﻿<p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Thiago Vieira — Web apps, browser tools and indie games" />
+  <img src="./assets/hero.png" width="100%" alt="Thiago Vieira — Developing web apps, browser tools and indie games" />
 </p>
 
 <p align="center">
-  <a href="https://thiagohv.github.io">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/thiago-henrique-vieira">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:thiagoh.vieira02@gmail.com">Email</a>
+  <a href="https://thiagohv.github.io" title="Portfolio"><img src="./assets/icon-portfolio.png" width="44" height="44" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/thiago-henrique-vieira" title="LinkedIn"><img src="./assets/icon-linkedin.svg" width="44" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:thiagoh.vieira02@gmail.com" title="Gmail"><img src="./assets/icon-gmail.svg" width="44" height="44" alt="Gmail" /></a>
 </p>
 
 ### Projects

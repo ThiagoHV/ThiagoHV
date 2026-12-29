@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="Gmail">
+  <defs>
+    <radialGradient id="gg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ea4335" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0f141c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="86" height="86" rx="20" fill="#0f141c" stroke="#222a36" stroke-width="2"/>
+  <rect x="2" y="2" width="84" height="84" rx="19" fill="url(#gg)"/>
+  <!-- Official modern Gmail M icon -->
+  <g transform="translate(19, 25)">
+    <!-- Left blue vertical leg -->
+    <path d="M3.5 38 H11.5 V18.5 L0 9.8 V34.5 C0 36.4 1.6 38 3.5 38 Z" fill="#4285f4"/>
+    <!-- Right green vertical leg -->
+    <path d="M38.5 38 H46.5 C48.4 38 50 36.4 50 34.5 V9.8 L38.5 18.5 V38 Z" fill="#34a853"/>
+    <!-- Top-right yellow corner -->
+    <path d="M38.5 4.2 V18.5 L50 9.8 V5.5 C50 1.2 45.1 -1.2 41.7 1.4 L38.5 4.2 Z" fill="#fbbc04"/>
+    <!-- Center red V -->
+    <path d="M11.5 18.5 V4.2 L25 14.4 L38.5 4.2 V18.5 L25 28.7 L11.5 18.5 Z" fill="#ea4335"/>
+    <!-- Top-left crimson corner -->
+    <path d="M0 5.5 V9.8 L11.5 18.5 V4.2 L8.3 1.4 C4.9 -1.2 0 1.2 0 5.5 Z" fill="#c5221f"/>
+  </g>
+</svg>
